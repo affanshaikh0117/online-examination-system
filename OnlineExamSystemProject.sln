@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31424.327
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineExamSystemProject", "OnlineExamSystemProject.csproj", "{DFB8CC46-B759-4A2E-8847-5496A82C804F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DFB8CC46-B759-4A2E-8847-5496A82C804F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DFB8CC46-B759-4A2E-8847-5496A82C804F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DFB8CC46-B759-4A2E-8847-5496A82C804F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DFB8CC46-B759-4A2E-8847-5496A82C804F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0031AEED-9252-497C-96D2-300764188430}
+	EndGlobalSection
+EndGlobal
